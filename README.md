@@ -1,6 +1,6 @@
 # CaretBadge 개인정보처리방침
 
-시행일: 2026년 12월 5일
+시행일: 2026년 12월 14일
 
 CaretBadge(이하 "앱")는 Windows에서 텍스트 커서 옆에 현재 한/영 입력 상태를 작은 배지로 보여 주는 프로그램입니다. 이 방침은 앱이 어떤 정보를 다루고, 무엇을 하지 않는지 설명합니다.
 
@@ -44,7 +44,8 @@ CaretBadge(이하 "앱")는 Windows에서 텍스트 커서 옆에 현재 한/영
 
 - 로그와 진단 기록에는 **입력한 글자와 창 제목이 기록되지 않습니다.**
 - 로그에는 앱 실행 파일과 설정 파일의 경로가 남을 수 있고, 이 경로에는 Windows 사용자 계정 폴더 이름이 포함될 수 있습니다.
-- Microsoft Store 판은 Windows가 같은 파일을 앱 전용 폴더(`%LOCALAPPDATA%\Packages\CaretBadge...\LocalCache\`)에 저장합니다.
+- Microsoft Store 판에서는 Windows가 같은 파일을 앱 전용 폴더(`%LOCALAPPDATA%\Packages\Rackli404.CaretBadge_c40qz2tpnmrzr\LocalCache\`)에 저장합니다.
+- 단, 이 PC에서 단독 실행 파일을 먼저 써서 위 표의 폴더가 이미 있으면 Microsoft Store 판도 그 폴더를 그대로 사용합니다. 이 경우 Store 판을 제거해도 그 폴더는 남으며 직접 지울 수 있습니다.
 
 ## 4. 제3자 제공
 
@@ -52,7 +53,7 @@ CaretBadge(이하 "앱")는 Windows에서 텍스트 커서 옆에 현재 한/영
 
 ## 5. 정보 삭제 방법
 
-- 앱을 제거하면 Microsoft Store 판의 설정과 로그는 Windows가 함께 지웁니다.
+- Microsoft Store 판을 제거하면 Windows가 앱 전용 폴더에 저장된 설정과 로그를 함께 지웁니다. 단, 3절에 설명한 기존 폴더에 저장된 파일은 남으므로 직접 지울 수 있습니다.
 - 단독 실행 파일 판은 위 3절의 `CaretBadge` 폴더를 직접 지우면 됩니다.
 - 의견 보내기로 제출한 내용의 삭제를 원하시면 아래 연락처로 알려 주세요.
 
@@ -68,7 +69,7 @@ CaretBadge(이하 "앱")는 Windows에서 텍스트 커서 옆에 현재 한/영
 
 # CaretBadge Privacy Policy (English)
 
-Effective date: December 5, 2026
+Effective date: December 14, 2026
 
 CaretBadge ("the app") shows the current Korean/English input mode as a small badge next to the text cursor on Windows. This policy explains what information the app handles and what it does not do. If the Korean and English versions differ, the Korean version prevails.
 
@@ -112,7 +113,8 @@ The following files are stored only on your PC and are never sent by the app.
 
 - Logs and traces **never contain the text you type or window titles.**
 - Logs may contain the paths of the app executable and settings file, which may include your Windows account folder name.
-- In the Microsoft Store version, Windows stores the same files in the app's private folder (`%LOCALAPPDATA%\Packages\CaretBadge...\LocalCache\`).
+- In the Microsoft Store version, Windows stores the same files in the app's private folder (`%LOCALAPPDATA%\Packages\Rackli404.CaretBadge_c40qz2tpnmrzr\LocalCache\`).
+- However, if the folders in the table above already exist because you used the standalone executable on this PC first, the Store version keeps using them. These folders remain after you uninstall the Store version, and you can delete them yourself.
 
 ## 4. Sharing with third parties
 
@@ -120,7 +122,7 @@ The app does not share or sell any information to third parties.
 
 ## 5. Deleting information
 
-- Uninstalling the Microsoft Store version removes its settings and logs.
+- When you uninstall the Microsoft Store version, Windows removes the settings and logs stored in the app's private folder. Files stored in the existing folders described in section 3 remain and can be deleted manually.
 - For the standalone executable, delete the `CaretBadge` folders listed in section 3.
 - To request deletion of feedback you submitted, contact us using the link below.
 
