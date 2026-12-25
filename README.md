@@ -1,6 +1,6 @@
 # CaretBadge 개인정보처리방침
 
-시행일: 2026년 12월 21일
+시행일: 2026년 12월 25일
 
 CaretBadge(이하 "앱")는 Windows에서 텍스트 커서 옆에 현재 한/영 입력 상태를 작은 배지로 보여 주는 프로그램입니다. 이 방침은 앱이 어떤 정보를 다루고, 무엇을 하지 않는지 설명합니다.
 
@@ -25,7 +25,7 @@ CaretBadge(이하 "앱")는 Windows에서 텍스트 커서 옆에 현재 한/영
 
 **마우스 입력에 대하여:** Windows 저수준 마우스 훅으로 기본 단추 누름과 가로·세로 휠 입력 여부를 확인합니다. 스크롤 중 커서 위치를 더 자주 확인하며 휠 방향이나 이동량은 저장하지 않습니다. 마우스 이동 경로는 기록하지 않으며 원래 프로그램의 마우스 입력을 차단하지 않습니다.
 
-**키보드 입력에 대하여:** 앱은 Windows의 저수준 키보드 훅을 사용하지만, 위 다섯 키를 구분하고, 키 입력 여부로 클릭·스크롤 판정을 취소하고 커서 위치를 잠시 더 자주 확인합니다. 다른 키의 내용(입력한 글자)은 읽어서 저장하거나 보내지 않으며, 모든 키 입력은 그대로 원래 프로그램에 전달됩니다.
+**키보드 입력에 대하여:** 앱은 Windows의 저수준 키보드 훅을 사용하지만, 위 다섯 키를 구분하고, 키 입력 여부로 클릭·스크롤 판정을 취소하고 커서 위치를 잠시 더 자주 확인합니다. Windows Terminal에서는 한글 상태에서 키가 눌린 시각과 커서가 움직였는지를 메모리에서 잠시 비교해, 조합 중인 글자 옆으로 배지 위치를 맞춥니다. 다른 키의 내용(입력한 글자)은 읽어서 저장하거나 보내지 않으며, 모든 키 입력은 그대로 원래 프로그램에 전달됩니다.
 
 ## 2. 앱이 인터넷과 연결되는 경우
 
@@ -72,7 +72,7 @@ CaretBadge(이하 "앱")는 Windows에서 텍스트 커서 옆에 현재 한/영
 
 # CaretBadge Privacy Policy (English)
 
-Effective date: December 21, 2026
+Effective date: December 25, 2026
 
 CaretBadge ("the app") shows the current Korean/English input mode as a small badge next to the text cursor on Windows. This policy explains what information the app handles and what it does not do. If the Korean and English versions differ, the Korean version prevails.
 
@@ -97,7 +97,7 @@ To show the badge in the right place and state, the app checks the following whi
 
 **About mouse input:** A Windows low-level mouse hook detects primary button presses and horizontal or vertical wheel events. The app checks the caret position more often during scrolling. It does not store wheel direction or distance, record mouse paths, or block mouse input.
 
-**About keyboard input:** A Windows low-level keyboard hook distinguishes the five keys above. The app also detects when a key is pressed to end click or scroll tracking and briefly check the caret position more often. It does not store or send typed characters. Every keystroke passes through to the original program unchanged.
+**About keyboard input:** A Windows low-level keyboard hook distinguishes the five keys above. The app also detects when a key is pressed to end click or scroll tracking and briefly check the caret position more often. In Windows Terminal, while in Korean mode, it briefly compares in memory the time a key was pressed with whether the caret has moved, to place the badge next to the character being composed. It does not store or send typed characters. Every keystroke passes through to the original program unchanged.
 
 ## 2. When the app connects to online services
 
